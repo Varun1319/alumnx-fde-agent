@@ -1,0 +1,16 @@
+# secrets
+.env
+*.env
+!.env.example
+# python
+__pycache__/
+.pytest_cache/
+.venv/
+backend/data/
+*.db
+# node
+frontend/node_modules/
+frontend/dist/
+# os
+.DS_Store
+vite.config.js.timestamp-*

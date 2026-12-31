@@ -1,0 +1,19 @@
+# Render Blueprint: New > Blueprint > pick this repo. Secrets are entered in the Render dashboard,
+# never committed (sync: false).
+services:
+  - type: web
+    name: alumnx-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_FDE_TALENT_HUNT_KEY
+        sync: false
+      - key: GEMINI_BASE_URL
+        value: https://fde-talent-hunt-geminikeys.onrender.com
+      - key: ALUMNX_MCP_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
