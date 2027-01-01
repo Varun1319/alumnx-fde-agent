@@ -79,6 +79,7 @@ def dashboard(db: Session):
     for f in db.query(Feedback).order_by(Feedback.id).all():
         human_by_conv[f.conversation_id].append(f.rating)
     counts = dict(db.query(Message.conversation_id, func.count(Message.id)).group_by(Message.conversation_id).all())
+    convs = [c for c in convs if counts.get(c.id, 0) > 0]  # a "+ New chat" click nobody typed in is not a conversation
 
     table = []
     for c in sorted(convs, key=lambda c: c.updated_at, reverse=True):

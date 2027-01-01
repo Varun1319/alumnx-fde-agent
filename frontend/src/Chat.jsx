@@ -162,6 +162,7 @@ export default function Chat() {
 
   const newChat = async () => {
     if (busy) return
+    if (cid && messages.length === 0) return  // already on an empty chat: don't create another
     try {
       const c = await api.create()
       setCid(c.id); cidRef.current = c.id; setMessages([]); setUsage(null); setError(''); setSideOpen(false)
