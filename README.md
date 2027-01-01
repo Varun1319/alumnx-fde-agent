@@ -5,7 +5,7 @@ customer, it answers questions only from Alumnx's own Knowledge Base, matches a 
 on the Alumnx Jobs portal, and gives the team a dashboard of question types, human vs AI-evaluated
 sentiment, and token cost.
 
-**Live app:** [alumnx-fde-agent-yskw.onrender.com](https://alumnx-fde-agent-yskw.onrender.com) · **Video:** _add your video link_ · **Dashboard:** `/dashboard` (access key in the submission form)
+**Live app:** [alumnx-fde-agent-yskw.onrender.com](https://alumnx-fde-agent-yskw.onrender.com) · **Dashboard:** `/dashboard` (access key in the submission form)
 
 ![Architecture](docs/architecture.png)
 
